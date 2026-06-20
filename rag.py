@@ -423,7 +423,7 @@ def build_llm(model_info: dict, temperature: float = 0.1):
         if not api_key:
             raise ValueError("GEMINI_API_KEY not set. Enter it in the sidebar.")
         return ChatGoogleGenerativeAI(
-            model=model_name, temperature=temperature, gemini_api_key=api_key
+            model=model_name, temperature=temperature, google_api_key=api_key
         )
 
     raise ValueError(f"Unknown provider: {provider}")
